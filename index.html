@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glass-orb orb-1"></div>
+  <div class="glass-orb orb-2"></div>
+
+  <div class="container">
+    <section class="hero">
+      <span class="tag">Web Systems and Technologies</span>
+      <h1>Student Profile</h1>
+      <p>
+        Welcome to my interactive student profile webpage. This project presents my basic
+        information, JavaScript activities, object details, loops, functions, and array
+        output.
+      </p>
+
+      <div class="profile-box">
+        <p><span class="highlight">Name:</span> Mary Grace Pagon</p>
+        <p><span class="highlight">Course:</span> BS Information Technology</p>
+        <p><span class="highlight">Passion:</span> Exploring different Programming Languages</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>JavaScript Basics</h2>
+        <div id="jsBasics"></div>
+        <div class="button-wrap">
+          <button onclick="showWelcome()">Say hello</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Loops and Functions</h2>
+        <div id="loopOutput"></div>
+      </div>
+
+      <div class="card">
+        <h2>JavaScript Object</h2>
+        <div id="objectOutput"></div>
+      </div>
+
+      <div class="card">
+        <h2>Subjects Array and DOM</h2>
+        <ul id="subjectsOutput"></ul>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      IT Elective 1 Lab exam | created by: Mary Grace A. Pagon
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
